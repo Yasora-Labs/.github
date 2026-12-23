@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Yasora-Labs/.github/main/assets/icon.svg" width="96" alt="Yasora Labs logo"></p>
+
 # Yasora Labs — Independent Software Engineering & Research Projects
 
 **Intelligent Software. Structured Engineering. Real Solutions.**
