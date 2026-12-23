@@ -8,13 +8,13 @@ Yasora Labs is an independent software development initiative by Yasora Labs, br
 
 ## Project categories
 
-| Product | Category | Purpose & Status |
-| --- | --- | --- |
-| [**YasGuard**](https://github.com/Yasora-Labs/YasGuard) | AI Engineering Infrastructure | Local-first AI coding-agent task coordination, Git scope auditing, and change-review trails. Open source (MIT) · Runnable baseline; advisory checks. |
-| [**YasMemora**](https://github.com/Yasora-Labs/YasMemora) | Education & Learning Technology | Offline-first language learning and spaced repetition; built on the open-source Etude project. Open source · AGPL-3.0. |
-| [**YasForma**](https://github.com/Yasora-Labs/YasForma) | Document & Productivity Software | Local-first document conversion (MarkItDown on desktop) and editable Markdown workflows. Open source (MIT) · Alpha. |
-| **YasNava** | Multimedia Software | Cross-platform multimedia and media playback software. Private development · Pre-release · [Project information](https://github.com/Yasora-Labs/YasNava-Support). |
-| **YasCareer** | Career Technology & Automation | Local-first job discovery, explainable matching, and human-supervised career workflows. Private MVP in development. |
+| Product | Category | Purpose & Status | Platforms |
+| --- | --- | --- | --- |
+| [**YasMemora**](https://github.com/Yasora-Labs/YasMemora) | Education & Learning Technology | Offline German and English flashcards with spaced repetition; built on the open-source Etude project. Open source · AGPL-3.0 · Released (1.4.12). | Ready: Android, macOS, Windows, Linux, web. Open: iOS app, TV. |
+| [**YasForma**](https://github.com/Yasora-Labs/YasForma) | Document & Productivity Software | Local-first document conversion (MarkItDown on desktop) and editable Markdown workflows. Open source (MIT) · Alpha, no public release yet. | Ready: macOS (Apple silicon, local build), Android (debug build). In development: Windows, Linux, macOS Intel. Open: iOS. |
+| [**YasCareer**](https://github.com/Yasora-Labs/YasCareer) | Career Technology & Automation | Local-first job discovery, explainable matching, and human-supervised career workflows. Open source (MIT) · Alpha (0.1.0). | Ready: macOS (browser app). In development: Linux, Windows, phone browsers. Open: native mobile apps. |
+| [**YasGuard**](https://github.com/Yasora-Labs/YasGuard) | AI Engineering Infrastructure | Local-first AI coding-agent task coordination, Git scope auditing, and change-review trails. Open source (MIT) · Alpha, advisory checks, no public release yet. | Ready: command line and MCP server. In development: Linux and Windows checks. |
+| **YasNava** | Multimedia Software | Media playback software for phone, TV and web. Private development · Pre-release · [Project information](https://github.com/Yasora-Labs/YasNava-Support). | In development: Android phone and TV, web. Open: iOS, Apple TV, desktop. Nothing released yet. |
 
 *YasForma and YasGuard were previously associated with the `Yasora-Markdown-Studio` and `yasora-agentguard` repository names. Existing repository history, licenses, and upstream attribution are preserved.*
 
