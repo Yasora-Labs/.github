@@ -31,4 +31,16 @@ Yasora Labs is an independent software development initiative by Yasora Labs, br
 - Open-source integrity
 - Continuous improvement
 
+## Tools we use
+
+AI tools are tools: they help with drafts, code and checks. People decide, review and take responsibility.
+
+| Area | Tools |
+| --- | --- |
+| AI-assisted development | Claude Code, Google Antigravity, ChatGPT, GitHub Copilot, Factory Droid |
+| Agent workflow and specifications | MCP, OpenSpec, Serena, Context7 |
+| Version control and delivery | Git, GitHub, GitHub Actions, Docker |
+| Testing and device checks | Playwright, Maestro, Android SDK, ADB |
+| Automation | n8n, local command-line tools, SQLite |
+
 Projects are at different maturity levels. **A planned feature is not a shipped feature, and a passing test in one environment is not a cross-platform release guarantee.** See individual repositories for verified behavior, known limitations, installation details, and licenses.
